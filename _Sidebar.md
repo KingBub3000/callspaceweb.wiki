@@ -5,5 +5,3 @@
 [![Instructions](https://img.shields.io/badge/INSTRUCTIONS-269B72?style=for-the-badge)](Instructions)
 
 [![Settings](https://img.shields.io/badge/SETTINGS-D18A32?style=for-the-badge)](Settings)
-
----
