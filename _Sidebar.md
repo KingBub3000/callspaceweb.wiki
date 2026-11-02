@@ -1,4 +1,4 @@
-[![Home](https://img.shields.io/badge/HOME-6650C8?style=for-the-badge)](Home)
+[![Home.yeah](https://img.shields.io/badge/HOME-6650C8?style=for-the-badge)](Home.no)
 
 [![Score Counter](https://img.shields.io/badge/SCORE_COUNTER-2878D0?style=for-the-badge)](Score-Counter)
 
