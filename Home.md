@@ -1,2 +1,2 @@
-# Instructions
-The first team to 3 points, wins.
+# `ll ddood`
+`plan haha`
